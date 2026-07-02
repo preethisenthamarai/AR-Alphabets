@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR Flashcards for Alphabets A-N</title>
+
+    <script src="./libs/mindar-image-three.prod.js"></script>
+    <script src="./main.js" type="module"></script>
+
+    <style>
+        html, body {
+            margin: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            font-family: 'Comic Sans MS', Arial, sans-serif;
+        }
+
+        #start-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+
+            background: linear-gradient(
+                135deg,
+                #000000,
+                #0f172a,
+                #1e1b4b,
+                #312e81,
+                #4c1d95
+            );
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+            z-index: 1000;
+        }
+
+        #start-screen h1 {
+            font-size: 3.5rem;
+            color: white;
+            margin-bottom: 15px;
+
+            text-shadow:
+                0 0 10px #60a5fa,
+                0 0 20px #60a5fa,
+                0 0 40px #8b5cf6;
+        }
+
+        #start-screen h2 {
+            color: #dbeafe;
+            margin-bottom: 40px;
+            font-size: 1.4rem;
+        }
+
+        #start-btn {
+            background: linear-gradient(
+                90deg,
+                #3b82f6,
+                #8b5cf6
+            );
+
+            color: white;
+            border: none;
+
+            padding: 18px 45px;
+            font-size: 24px;
+            font-weight: bold;
+
+            border-radius: 50px;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 0 20px rgba(59,130,246,0.8),
+                0 0 40px rgba(139,92,246,0.7);
+
+            transition: all 0.3s ease;
+        }
+
+        #start-btn:hover {
+            transform: scale(1.1);
+
+            box-shadow:
+                0 0 30px rgba(59,130,246,1),
+                0 0 60px rgba(139,92,246,1);
+        }
+
+        #start-btn:active {
+            transform: scale(0.95);
+        }
+
+        .emoji {
+            font-size: 2.5rem;
+            margin: 10px;
+
+            animation: float 2s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .top-row,
+        .bottom-row {
+            position: absolute;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .top-row {
+            top: 40px;
+        }
+
+        .bottom-row {
+            bottom: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="start-screen">
+
+        <div class="top-row">
+            <span class="emoji">✈️</span>
+            <span class="emoji">⚽</span>
+            <span class="emoji">🚗</span>
+            <span class="emoji">🐶</span>
+            <span class="emoji">🐘</span>
+        </div>
+
+        <h1>🚀 AR Alphabet Adventure 🚀</h1>
+
+        <h2>Scan • Learn • Explore in 3D!</h2>
+
+        <button id="start-btn">
+            🌟 Let's Start Learning!
+        </button>
+
+        <div class="bottom-row">
+            <span class="emoji">🦒</span>
+            <span class="emoji">🦘</span>
+            <span class="emoji">🐵</span>
+            <span class="emoji">🚙</span>
+            <span class="emoji">🦄</span>
+        </div>
+
+    </div>
+
+</body>
+</html>
